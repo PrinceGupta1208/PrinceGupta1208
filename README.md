@@ -7,8 +7,11 @@
 🔭 I’m currently working on Frontend developer<br>👯 I’m looking to collaborate on projects<br>🤝 I’m looking for help with <br>🌱 I’m currently learning React JS<br>💬 Ask me about<br>⚡ Fun fact
 
 
-## 🌐 Socials:
-[![LinkedIn]([https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white](https://www.linkedin.com/in/prince-gupta2008/))]([mailto:prince177614@gmail.com](https://www.linkedin.com/in/prince-gupta2008/))
+<!-- ## 🌐 Socials:
+[![LinkedIn]([https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white](https://www.linkedin.com/in/prince-gupta2008/))]([mailto:prince177614@gmail.com](https://www.linkedin.com/in/prince-gupta2008/)) -->
+### 🌐 Connect with Me
+- **LinkedIn:** [linkedin.com/in/prince-gupta2008](https://www.linkedin.com/in/prince-gupta2008/)
+
 
 
 # 💻 Tech Stack:
